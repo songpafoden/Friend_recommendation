@@ -75,22 +75,29 @@ document.getElementById('friendForm').addEventListener('submit', async function(
             details.push('같은 전공: +5점');
         }
 
-        // 같은 취미 점수
-        if (person1.hobby === person2.hobby) {
+        // 같은 취미 점수 ("음악 감상"과 "음악감상", "댄스"와 "춤"을 같은 취미로 처리)
+        const aliases = { "사진찍기": "사진촬영", "영화": "영화감상", "음악": "음악감상", "댄스": "춤" };
+        const normalizeHobby = hobby => {
+            const compact = hobby.replace(/\s+/g, '');
+            return aliases[compact] || compact;
+        };
+        const hobby1 = normalizeHobby(person1.hobby);
+        const hobby2 = normalizeHobby(person2.hobby);
+        if (hobby1 === hobby2) {
             score += 15;
             details.push('같은 취미: +15점');
         } else {
             // 같은 그룹 내에 있는 취미인지 확인
-            const sports = ["축구", "헬스", "캠핑", "클라이밍", "등산", "농구", "배드민턴", "자전거타기", "운동", "춤"];
+            const sports = ["축구", "헬스", "캠핑", "클라이밍", "등산", "농구", "배드민턴", "자전거타기", "운동", "춤", "야구", "테니스", "배구", "사격", "승마"];
             const games = ["게임", "롤", "배틀그라운드", "오버워치", "피파"];
-            const arts = ["음악감상", "악기연주", "미술", "밴드"];
-            const leisure = ["여행", "사진촬영", "드라마감상", "영화감상"];
+            const arts = ["음악감상", "악기연주", "미술", "밴드", "노래"];
+            const leisure = ["여행", "사진촬영", "드라마감상", "영화감상", "낚시", "산책"];
             const others = ["요리", "독서"];
 
             const hobbyGroups = [sports, games, arts, leisure, others];
             let inSameGroup = false;
             for (let group of hobbyGroups) {
-                if (group.includes(person1.hobby) && group.includes(person2.hobby)) {
+                if (group.includes(hobby1) && group.includes(hobby2)) {
                     inSameGroup = true;
                     break;
                 }
