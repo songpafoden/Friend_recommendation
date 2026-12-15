@@ -28,4 +28,4 @@ python -m http.server 8000
 - `index.html`: 입력 화면
 - `app.js`: 점수 계산
 - `out.html`: 추천 결과 화면
-- `students.json`: 학생 데이터 120건
+- `students.json`: 학생 데이터 120건 (실제 인물이 아닌 가상 데이터)
