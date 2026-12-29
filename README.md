@@ -1,31 +1,37 @@
-# Friend_recommendation
+# 🫶 Friend Match
 
-나이, MBTI, 학과, 취미 등을 입력하면 학생 데이터에서 잘 맞는 친구 10명을 점수순으로 추천하는 웹페이지입니다. 인공지능 팀 프로젝트로 만들었습니다.
+Enter your age, MBTI, major and hobby, and this page ranks your **10 best matches**. It was an AI course team project, and I was the only developer. The interface is in Korean.
 
-## 실행
+**[Try it in your browser →](https://songpafoden.github.io/Friend_recommendation/)**
 
-`students.json`을 `fetch`로 읽기 때문에 `index.html`을 직접 열면 동작하지 않습니다. 저장소 폴더에서 로컬 서버를 실행하세요.
+## 🧮 How the score works
+
+| What is compared | Points |
+|---|---|
+| Age gap of 0 / 1 / 2 years | +5 / +3 / +1 |
+| MBTI match | −3 to +3 |
+| Same major | +5 |
+| Same hobby / same type of hobby | +15 / +8 |
+| Both finished military service | +5 |
+| Both women | +3 |
+
+The 120 student profiles are made up. They are not real people.
+
+## ▶️ Run it yourself
+
+The page loads `students.json` with `fetch`, so opening `index.html` directly will not work. Start a local server in this folder:
 
 ```bash
 python -m http.server 8000
 ```
 
-브라우저에서 `http://localhost:8000`에 접속합니다.
+Then open `http://localhost:8000`.
 
-## 점수 기준
+## 📁 Files
 
-| 항목 | 점수 |
-|------|------|
-| 나이 차이 0살 / 1살 / 2살 | +5 / +3 / +1 |
-| MBTI 궁합 | -3 ~ +3 |
-| 같은 학과 | +5 |
-| 같은 취미 / 같은 분류의 취미 | +15 / +8 |
-| 둘 다 군필 | +5 |
-| 둘 다 여자 | +3 |
-
-## 파일
-
-- `index.html`: 입력 화면
-- `app.js`: 점수 계산
-- `out.html`: 추천 결과 화면
-- `students.json`: 학생 데이터 120건 (실제 인물이 아닌 가상 데이터)
+| File | Job |
+|---|---|
+| `index.html` | Input form |
+| `app.js` | Scoring |
+| `out.html` | Results page |
+| `students.json` | Sample data |
