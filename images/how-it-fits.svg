@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-label="Project structure: everything runs in the browser" font-family="Segoe UI,Helvetica,Arial,sans-serif"><title>Project structure: everything runs in the browser</title><style>.t{font-size:20px;font-weight:700;fill:#191919}.b{font-size:15px;font-weight:600;fill:#191919}.s{font-size:13px;fill:#666}.w{font-size:15px;font-weight:600;fill:#fff}.ws{font-size:13px;fill:#fff}.x{fill:#fff;stroke:#c2c2c2;stroke-width:1.5}.d{fill:#fff3ec;stroke:#f47230;stroke-width:1.5}.a{fill:none;stroke:#666;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.n{font-size:13px;font-weight:700;fill:#257de0}</style><rect width="900" height="480" rx="14" fill="#fff" stroke="#e7e7e7"/>
+<text x="24" y="38" class="t">Everything runs in the browser</text>
+<text x="24" y="60" class="s">From your answers to the list of ten</text>
+<rect x="24" y="78" width="852" height="236" rx="12" fill="#f9f9f9" stroke="#e7e7e7"/>
+<rect x="48" y="104" width="190" height="76" rx="10" class="x"/><text x="143" y="137" class="b" text-anchor="middle">index.html</text><text x="143" y="159" class="s" text-anchor="middle">asks 8 questions</text>
+<path class="a" d="M246 142H341M333 135L341 142L333 149"/><text x="293" y="131" class="n" text-anchor="middle">1 answers</text>
+<rect x="350" y="104" width="200" height="76" rx="10" fill="#257de0"/><text x="450" y="137" class="w" text-anchor="middle">app.js</text><text x="450" y="159" class="ws" text-anchor="middle">scores, sorts, keeps 10</text>
+<path class="a" d="M558 142H653M645 135L653 142L645 149"/><text x="605" y="131" class="n" text-anchor="middle">3 top 10</text>
+<rect x="662" y="104" width="190" height="76" rx="10" class="x"/><text x="757" y="137" class="b" text-anchor="middle">out.html</text><text x="757" y="159" class="s" text-anchor="middle">shows the reasons</text>
+<rect x="350" y="222" width="200" height="70" rx="10" class="d"/><text x="450" y="252" class="b" text-anchor="middle">students.json</text><text x="450" y="274" class="s" text-anchor="middle">120 sample profiles</text>
+<path class="a" d="M450 215V189M443 197L450 189L457 197"/><text x="462" y="207" class="n">2 profiles</text>
+<text x="605" y="168" class="s" text-anchor="middle">localStorage</text>
+<text x="24" y="346" class="b">What this structure gives you</text>
+<rect x="24" y="360" width="274" height="96" rx="10" class="x"/><text x="40" y="387" class="b">No server code</text><text x="40" y="410" class="s">Only static files, so GitHub Pages</text><text x="40" y="429" class="s">can host the whole app</text>
+<rect x="313" y="360" width="274" height="96" rx="10" class="x"/><text x="329" y="387" class="b">Answers stay with you</text><text x="329" y="410" class="s">The app does not send your answers</text><text x="329" y="429" class="s">to any server</text>
+<rect x="602" y="360" width="274" height="96" rx="10" class="d"/><text x="618" y="387" class="b">Data is separate from code</text><text x="618" y="410" class="s">Replace one file to match with</text><text x="618" y="429" class="s">your own friends</text>
+</svg>
